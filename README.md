@@ -8,24 +8,26 @@
   </a>
   <p>
     <a href="https://tinkeringdao.dev">tinkeringdao.dev</a> &middot;
+    <a href="https://ashareeri.tinkeringdao.dev">Ashareeri Live Map</a> &middot;
+    <a href="https://tinkeringdao.dev/research/cimind/">CiMind Monograph</a> &middot;
     <a href="https://tinkeringdao.dev/log/">Field Journal</a> &middot;
-    <a href="https://tinkeringdao.dev/brand/">Brand Kit</a> &middot;
     <a href="mailto:hello@tinkeringdao.dev">hello@tinkeringdao.dev</a>
   </p>
 </div>
 
 ---
 
-TinkeringDao Labs builds local-first open-source software, embedded firmware, and hardware interoperability tools where intelligence meets physical silicon: on-device speech, assistive cognition, and robotics safety latches (`llama.cpp`, `sherpa-onnx`, `IndicTrans2`, `SQLite`), `aarch64` embedded Linux and ARMv8 NEON runtimes, OpenWrt `24.10` hybrid wired/WDS meshes, sub-zero solar `868 MHz` LoRa repeaters, and clean-room macOS hardware drivers (`IOKit` DisplayPort AUX, `QCC5181` DSP). Built and measured on hardware benches in Bavaria, Germany and published gratuitously as non-commercial FOSS.
+TinkeringDao Labs builds local-first open-source software, civic transparency tools, embedded firmware, and hardware interoperability drivers where software meets physical infrastructure and silicon: zero-cloud assistive cognition and on-device speech (`CiMind`, `satori`, `llama.cpp`, `sherpa-onnx`, `IndicTrans2`, `SQLite`), zero-login geospatial civic mapping (`Ashareeri`, `MapLibre GL`, `PMTiles`), `aarch64` embedded Linux and ARMv8 NEON runtimes (`cronos64`), OpenWrt `24.10` hybrid wired/WDS meshes (`wdsweave`), sub-zero solar `868 MHz` LoRa repeaters (`firnmesh`), and clean-room macOS hardware drivers (`IOKit` DisplayPort AUX, `QCC5181` DSP). Built and measured in Bavaria, Germany and published gratuitously as non-commercial FOSS.
 
-## Public Engineering Portfolio (`10` Repositories)
+## Public Engineering Portfolio (`11` Repositories)
 
-### On-Device Intelligence, Embedded Linux & Robotics
+### Assistive AI, On-Device Speech, Civic Systems & Embedded Linux
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
+| [`CiMind`](https://github.com/TinkeringDao/CiMind) | Zero-cloud dementia and MCI assistive-cognition kernel (`GDS 1–7`): 4-zone epistemic memory firewall, `< 5 ms` camera-free safety reflex reducer, 21-day `Median/MAD` clinical drift sentinel, SHA-256 hash-chained SQLite audit ledger, and official [`vectorize-io/hindsight#6887`](https://github.com/vectorize-io/hindsight/pull/6887) community integration ([`DOI: 10.5281/zenodo.24593980`](https://doi.org/10.5281/zenodo.24593980)) | Python, SQLite, Home Assistant, ESPHome |
 | [`satori`](https://github.com/TinkeringDao/satori) | Offline Android voice recorder, streaming transcriber, Malayalam-to-English `IndicTrans2` reader, and local `llama.cpp` note/to-do synthesizer for standard displays and the Motorola Razr cover screen | Kotlin, C++, `sherpa-onnx`, `llama.cpp` |
-| [`CiMind`](https://github.com/TinkeringDao/CiMind) | Local-first assistive cognition kernel: SHA-256 hash-chained SQLite audit ledger, 3-tier threshold action-intent policy evaluator, temporal memory client, melanopic EDI circadian lighting math, and Home Assistant / ESPHome blueprints | Python, SQLite, Home Assistant, ESPHome |
+| [`Ashareeri`](https://github.com/TinkeringDao/Ashareeri) | Zero-login, cookie-free civic transparency and live weather/infrastructure radar map for Kerala (`20,999` wards, PWD road warranties, `Rs. 100` ward budget explorer, `Rs. 10` bilingual `ML`/`EN` RTI drafter, `100%` direct-to-charity Narangamittayi; [`DOI: 10.5281/zenodo.24615300`](https://doi.org/10.5281/zenodo.24615300)) | TypeScript, React, MapLibre GL, Cloudflare Workers |
 | [`actlatch`](https://github.com/TinkeringDao/actlatch) | Fail-closed SQLite actuator fault-latch recovery controller, offline simulation scaffold, and commissioning safety checklist for Reachy Mini Wireless | Python, SQLite |
 | [`cronos64`](https://github.com/TinkeringDao/cronos64) | Native `aarch64` Go userspace runtime, ARMv8 NEON `int8` wake-word assembly, FDT v17 DTB memory/microphone patcher, thermal guard, and procedural 60 Hz display driver for unlocked MT8163 smart-display hardware (fork of [`HuskerMinion/techo5`](https://github.com/HuskerMinion/techo5)) | Go, ARM64 Assembly, Python, C |
 
@@ -40,8 +42,8 @@ TinkeringDao Labs builds local-first open-source software, embedded firmware, an
 
 | Repository | Focus | Stack |
 | :--- | :--- | :--- |
-| [`firnmesh`](https://github.com/TinkeringDao/firnmesh) | Sub-zero solar Li-Ion MPPT power management, `< 1 uA` `P25Q16H` QSPI deep-sleep gating, `SX1262` front-end calibration, and DFU CLI for Seeed SenseCAP Solar Node P1-Pro (`nRF52840` + `SX1262`) | C++, PlatformIO, Python |
 | [`wdsweave`](https://github.com/TinkeringDao/wdsweave) | Clean-room OpenWrt `24.10` hybrid wired/WDS mesh provisioning toolkit, `QCA9563` / `QCA9886` hardware architecture notes, and deterministic UCI configuration generator for TP-Link Deco M4R / P9 nodes | Python, Shell, OpenWrt UCI |
+| [`firnmesh`](https://github.com/TinkeringDao/firnmesh) | Sub-zero solar Li-Ion MPPT power management, `< 1 uA` `P25Q16H` QSPI deep-sleep gating, `SX1262` front-end calibration, and DFU CLI for Seeed SenseCAP Solar Node P1-Pro (`nRF52840` + `SX1262`) | C++, PlatformIO, Python |
 | [`wadamesh`](https://github.com/TinkeringDao/wadamesh) | Touch-UI MeshCore LoRa companion firmware fork (`nRF52840` / `ESP32-S3`, `LR1110` / `SX1262`), including upstream Elecrow ThinkNode M9 contribution [`ALLFATHER-BV/wadamesh#826`](https://github.com/ALLFATHER-BV/wadamesh/pull/826) merged in `beta_103` | C++, PlatformIO, LVGL |
 | [`meshcomod`](https://github.com/TinkeringDao/meshcomod) | MeshCore repeater and companion firmware builds (`ESP32` / `nRF52`) | C++, PlatformIO, LoRa |
 
@@ -49,10 +51,10 @@ Shared SHA-pinned GitHub Actions workflows, security gates, and community health
 
 ## Component & Infrastructure Support
 
-Sensor/passive components and developer infrastructure used across bench testing:
+Hardware, sensor/passive components, and developer infrastructure supporting active bench validation:
 
-- [ThirdReality](https://www.3reality.com) for Zigbee and Matter vibration (`3RVS01031Z`), motion, and night-pathway sensors in camera-free assistive living validation.
-- [WAGO](https://www.wago.com) (`221 + Gelbox IPX8` splices and `2060` SMD terminals), [Coilcraft](https://www.coilcraft.com) (`XAL4020-222MEC` shielded power inductors), and [Samtec](https://www.samtec.com) (`TSW-110-07-G-S` interconnects).
-- [LiveKit](https://livekit.io) (realtime WebRTC/SIP voice infrastructure) and [Composio](https://composio.dev) (structured tool integrations).
+- [Zyxel Networks](https://www.zyxel.com) (`WBE660S` and `NWA130BE` Wi-Fi 7 access points), [ClockworkPi](https://www.clockworkpi.com) (`PicoCalc` handheld terminal), and [Nitrokey](https://www.nitrokey.com) (`Nitrokey 3A/3C NFC` open-source hardware security keys).
+- [ThirdReality](https://www.3reality.com) (Zigbee/Matter `3RVS01031Z` vibration and night-pathway sensors), [Athom](https://www.athom.tech) (`ESPHome` 24 GHz mmWave and PIR/Lux room sensors), [WAGO](https://www.wago.com) (`2060` SMD and `734` PCB terminal blocks), and [Coilcraft](https://www.coilcraft.com) (`XAL4020-222MEC` shielded power inductors).
+- [LiveKit](https://livekit.io) (realtime WebRTC/SIP voice infrastructure), [Deepgram](https://deepgram.com) (`Nova-3` STT and `Aura-2` TTS), and [Composio](https://composio.dev) (structured MCP tool integrations).
 
 All repositories are published gratuitously as non-commercial FOSS (EU CRA `Regulation (EU) 2024/2847` Recitals 15 & 18; no paid consulting, commercial licensing, or paid support services). See [`LEGAL.md`](LEGAL.md) for statutory interoperability, trademark nominative fair use (`§ 23 Abs. 1 Nr. 3 MarkenG`), and German statutory notices.
