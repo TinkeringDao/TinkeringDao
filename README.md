@@ -1,7 +1,7 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero.svg?v=2" width="1200" height="528" alt="TinkeringDao Bavarian hardware and local-first AI bench. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-hd.svg" width="1200" height="528" alt="TinkeringDao Bavarian hardware and local-first AI bench. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit.svg?v=2" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-hd.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
 **Bench menu**
 
@@ -27,14 +27,14 @@
 Clouds go dark. Warranties expire. Vendor apps demand an account to toggle a wire. Silicon still works.
 
 <details>
-<summary><a name="quest"><img src="./assets/pixel/quest.svg?v=2" width="1200" height="312" alt="The hardware road: Cloud Paywall, Dead API, Locked DPCD, and -15C Ice. Click to flash clean-room firmware." /></a></summary>
+<summary><a name="quest"><img src="./assets/pixel/quest-hd.svg" width="1200" height="312" alt="The hardware road: Cloud Paywall, Dead API, Locked DPCD, and -15C Ice. Click to flash clean-room firmware." /></a></summary>
 <br />
-<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear.svg?v=2" width="1200" height="312" alt="Clean-room firmware flashed: 0 EUR/mo cloud rent, 100% offline, IOKit AUX unlocked, sub-uA solar MPPT." /></a>
+<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-hd.svg" width="1200" height="312" alt="Clean-room firmware flashed: 0 EUR/mo cloud rent, 100% offline, IOKit AUX unlocked, sub-uA solar MPPT." /></a>
 
 **Four lock-in traps cleared.** On-device speech and assistive cognition run without API keys (`CiMind`, `satori`), civic ward data loads from static `PMTiles` without cookies (`Ashareeri`), ultrawide split-mode writes straight to volatile `DPCD` SRAM (`auxpane`), and solar `868 MHz` LoRa repeaters sleep below `1 uA` through Alpine winters (`firnmesh`).
 </details>
 
-## <a name="h-lab"><img src="./assets/pixel/h-lab.svg?v=2" width="28" height="28" align="absmiddle" alt="" /></a> Bench Builds: Pick Your System
+## <a name="h-lab"><img src="./assets/pixel/h-lab-hd.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Builds: Pick Your System
 
 Click any bench module to jump straight to the repository.
 
@@ -57,7 +57,7 @@ Somebody left a flight case under the soldering station. It is not locked.
 <details>
 <summary><a name="vault"><img src="./assets/pixel/vault-bar.svg" width="1200" height="136" alt="Open the firmware crate: 3 more LoRa and CI repositories" /></a></summary>
 <br />
-<img src="./assets/pixel/vault-open.svg?v=2" width="1200" height="304" alt="Crate opened: wadamesh, meshcomod, and .github" />
+<img src="./assets/pixel/vault-open-hd.svg" width="1200" height="304" alt="Crate opened: wadamesh, meshcomod, and .github" />
 
 - <a href="https://github.com/TinkeringDao/wadamesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/wadamesh-badge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/wadamesh-badge-light.svg"><img src="./assets/projects/wadamesh-badge-dark.svg" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;<b>wadamesh</b></a>: Touch-UI MeshCore LoRa companion firmware fork (`nRF52840` / `ESP32-S3`, `LR1110` / `SX1262`), including upstream Elecrow ThinkNode M9 contribution [`ALLFATHER-BV/wadamesh#826`](https://github.com/ALLFATHER-BV/wadamesh/pull/826) merged in `beta_103`.
 - **[meshcomod](https://github.com/TinkeringDao/meshcomod)**: MeshCore repeater and companion firmware builds (`ESP32` / `nRF52`).
@@ -71,7 +71,7 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 <details>
 <summary><a name="fog"><img src="./assets/pixel/fog-bar.svg" width="1200" height="136" alt="Enter the cloud-lock fog: boss ahead" /></a></summary>
 <br />
-<a href="https://github.com/TinkeringDao/TinkeringDao/blob/main/LEGAL.md"><img src="./assets/pixel/boss.svg?v=2" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
+<a href="https://github.com/TinkeringDao/TinkeringDao/blob/main/LEGAL.md"><img src="./assets/pixel/boss-hd.svg" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
 
 **Proprietary Cloud Lock-In &amp; Brickware (`HTTP 402`).** Weakness: statutory clean-room interoperability (`EU Dir. 2009/24/EC Art. 6`, `UrhG § 69d / § 69e`) and open-source firmware that runs locally on hardware you already paid for.
 </details>
@@ -85,7 +85,7 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 Hardware supporting active bench validation, plus plain-English legal &amp; licensing answers.
 
 <details>
-<summary><a name="faq"><img src="./assets/pixel/faq-bar.svg?v=2" width="1200" height="136" alt="Bench partners and statutory FAQ: click to open" /></a></summary>
+<summary><a name="faq"><img src="./assets/pixel/faq-bar-hd.svg" width="1200" height="136" alt="Bench partners and statutory FAQ: click to open" /></a></summary>
 <br />
 
 **Component &amp; Infrastructure Support**
@@ -126,4 +126,4 @@ Strictly on lawfully acquired first-party hardware via black-box protocol observ
 
 All repositories are published gratuitously as non-commercial FOSS (EU CRA `Regulation (EU) 2024/2847` Recitals 15 &amp; 18; no paid consulting, commercial licensing, or paid support services). See [`LEGAL.md`](LEGAL.md) for statutory interoperability, trademark nominative fair use (`§ 23 Abs. 1 Nr. 3 MarkenG`), and German statutory notices.
 
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits.svg?v=2" width="1200" height="384" alt="Bavarian sunrise: all systems local, TinkeringDao Labs." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-hd.svg" width="1200" height="384" alt="Bavarian sunrise: all systems local, TinkeringDao Labs." /></a>
