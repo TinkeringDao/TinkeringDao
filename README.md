@@ -1,21 +1,21 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero-hd.svg" width="1200" height="528" alt="TinkeringDao Bavarian hardware and local-first AI bench. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-v2.svg" width="1200" height="528" alt="TinkeringDao Bavarian hardware and local-first AI bench. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-hd.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-v2.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
 **Bench menu**
 
-- **Live civic radar**: open <a href="https://ashareeri.tinkeringdao.dev">ashareeri.tinkeringdao.dev</a> (`20,999` Kerala local-body wards, zero login, zero cookies)
+- **Live civic radar**: open <a href="https://ashareeri.tinkeringdao.dev">ashareeri.tinkeringdao.dev</a> (`20,999` Kerala local-body wards, `22` switchable layers, zero login, zero cookies)
 - **Clinical monograph**: read <a href="https://tinkeringdao.dev/research/cimind/">CiMind</a> (<a href="https://doi.org/10.5281/zenodo.24593980">DOI: 10.5281/zenodo.24593980</a>, merged <a href="https://github.com/vectorize-io/hindsight/pull/6887">vectorize-io/hindsight#6887</a>)
 - **On-device speech**: install <a href="https://github.com/TinkeringDao/satori/releases">satori Android APK</a> (`sherpa-onnx`, `IndicTrans2`, `llama.cpp`)
 - **Field journal**: read hardware &amp; teardown notes at <a href="https://tinkeringdao.dev/log/">tinkeringdao.dev/log</a>
 - **Star a repo**: if a driver, firmware build, or kernel saved your hardware from e-waste, star it
 
 <p>
-  <a href="https://tinkeringdao.dev"><img src="./assets/pixel/btn-website.svg" height="44" alt="tinkeringdao.dev" /></a>
-  <a href="https://ashareeri.tinkeringdao.dev"><img src="./assets/pixel/btn-ashareeri.svg" height="44" alt="Ashareeri Live Map" /></a>
-  <a href="https://tinkeringdao.dev/research/cimind/"><img src="./assets/pixel/btn-monograph.svg" height="44" alt="CiMind Monograph" /></a>
-  <a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/btn-journal.svg" height="44" alt="Field Journal" /></a>
+  <a href="https://tinkeringdao.dev"><img src="./assets/pixel/btn-website-v2.svg" height="44" alt="tinkeringdao.dev" /></a>
+  <a href="https://ashareeri.tinkeringdao.dev"><img src="./assets/pixel/btn-ashareeri-v2.svg" height="44" alt="Ashareeri Map" /></a>
+  <a href="https://tinkeringdao.dev/research/cimind/"><img src="./assets/pixel/btn-monograph-v2.svg" height="44" alt="CiMind Paper" /></a>
+  <a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/btn-journal-v2.svg" height="44" alt="Field Journal" /></a>
 </p>
 </details>
 
@@ -27,11 +27,11 @@
 Clouds go dark. Warranties expire. Vendor apps demand an account to toggle a wire. Silicon still works.
 
 <details>
-<summary><a name="quest"><img src="./assets/pixel/quest-hd.svg" width="1200" height="312" alt="The hardware road: Cloud Paywall, Dead API, Locked DPCD, and -15C Ice. Click to flash clean-room firmware." /></a></summary>
+<summary><a name="quest"><img src="./assets/pixel/quest-v2.svg" width="1200" height="312" alt="The hardware road: Cloud Paywall, Dead API, Locked DPCD, and -15C Ice. Click to flash clean-room firmware." /></a></summary>
 <br />
-<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-hd.svg" width="1200" height="312" alt="Clean-room firmware flashed: 0 EUR/mo cloud rent, 100% offline, IOKit AUX unlocked, sub-uA solar MPPT." /></a>
+<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-v2.svg" width="1200" height="312" alt="Clean-room firmware flashed: 0 EUR/mo cloud rent, 100% offline, IOKit AUX unlocked, sub-uA solar MPPT." /></a>
 
-**Four lock-in traps cleared.** On-device speech and assistive cognition run without API keys (`CiMind`, `satori`), civic ward data loads from static `PMTiles` without cookies (`Ashareeri`), ultrawide split-mode writes straight to volatile `DPCD` SRAM (`auxpane`), and solar `868 MHz` LoRa repeaters sleep below `1 uA` through Alpine winters (`firnmesh`).
+**Four lock-in traps cleared.** On-device speech and assistive cognition run without API keys (`CiMind`, `satori`), civic ward data loads from static vector layers without cookies (`Ashareeri`), ultrawide split-mode writes straight to volatile `DPCD` SRAM (`auxpane`), and solar `868 MHz` LoRa repeaters sleep below `1 uA` through Alpine winters (`firnmesh`).
 </details>
 
 ## <a name="h-about"><img src="./assets/pixel/h-about.svg" width="28" height="28" align="absmiddle" alt="" /></a> About Me
@@ -48,11 +48,11 @@ Long-form bench notes, schematics, power budgets, and dead ends live in the [Fie
 
 Click any bench module to jump straight to the repository.
 
-<p><a href="https://github.com/TinkeringDao/CiMind"><img src="./assets/pixel/card-cimind.svg" width="33%" align="top" alt="CiMind: zero-cloud dementia and MCI assistive-cognition kernel" /></a><a href="https://github.com/TinkeringDao/satori"><img src="./assets/pixel/card-satori.svg" width="33%" align="top" alt="satori: offline Android voice recorder, Malayalam reader, and Razr synthesizer" /></a><a href="https://github.com/TinkeringDao/Ashareeri"><img src="./assets/pixel/card-ashareeri-v2.svg" width="33%" align="top" alt="Ashareeri: zero-login civic transparency and live weather radar map for 20,999 Kerala wards" /></a><a href="https://github.com/TinkeringDao/wdsweave"><img src="./assets/pixel/card-wdsweave.svg" width="33%" align="top" alt="wdsweave: clean-room OpenWrt 24.10 hybrid wired and WDS mesh toolkit" /></a><a href="https://github.com/TinkeringDao/firnmesh"><img src="./assets/pixel/card-firnmesh.svg" width="33%" align="top" alt="firnmesh: sub-zero solar Li-Ion MPPT and sub-uA QSPI sleep LoRa repeater firmware" /></a><a href="https://github.com/TinkeringDao/auxpane"><img src="./assets/pixel/card-auxpane.svg" width="33%" align="top" alt="auxpane: native macOS IODPDevice DisplayPort AUX dual-monitor split driver" /></a><a href="https://github.com/TinkeringDao/biquadctl"><img src="./assets/pixel/card-biquadctl.svg" width="33%" align="top" alt="biquadctl: zero-daemon macOS Bluetooth RFCOMM 10-band parametric biquad NVRAM EQ" /></a><a href="https://github.com/TinkeringDao/cronos64"><img src="./assets/pixel/card-cronos64.svg" width="33%" align="top" alt="cronos64: native aarch64 Go runtime and ARMv8 NEON wake-word assembly for unlocked smart displays" /></a><a href="https://github.com/TinkeringDao/actlatch"><img src="./assets/pixel/card-actlatch.svg" width="33%" align="top" alt="actlatch: fail-closed SQLite actuator fault-latch recovery controller for Reachy Mini Wireless" /></a></p>
+<p><a href="https://github.com/TinkeringDao/CiMind"><img src="./assets/pixel/card-cimind-v2.svg" width="33%" align="top" alt="CiMind: zero-cloud dementia and MCI assistive-cognition kernel" /></a><a href="https://github.com/TinkeringDao/satori"><img src="./assets/pixel/card-satori-v2.svg" width="33%" align="top" alt="satori: offline Android voice recorder, Malayalam reader, and Razr synthesizer" /></a><a href="https://github.com/TinkeringDao/Ashareeri"><img src="./assets/pixel/card-ashareeri-v3.svg" width="33%" align="top" alt="Ashareeri: zero-login civic transparency and live weather radar map for 20,999 Kerala wards" /></a><a href="https://github.com/TinkeringDao/wdsweave"><img src="./assets/pixel/card-wdsweave-v2.svg" width="33%" align="top" alt="wdsweave: clean-room OpenWrt 24.10 hybrid wired and WDS mesh toolkit" /></a><a href="https://github.com/TinkeringDao/firnmesh"><img src="./assets/pixel/card-firnmesh-v2.svg" width="33%" align="top" alt="firnmesh: sub-zero solar Li-Ion MPPT and sub-uA QSPI sleep LoRa repeater firmware" /></a><a href="https://github.com/TinkeringDao/auxpane"><img src="./assets/pixel/card-auxpane-v2.svg" width="33%" align="top" alt="auxpane: native macOS IODPDevice DisplayPort AUX dual-monitor split driver" /></a><a href="https://github.com/TinkeringDao/biquadctl"><img src="./assets/pixel/card-biquadctl-v2.svg" width="33%" align="top" alt="biquadctl: zero-daemon macOS Bluetooth RFCOMM 10-band parametric biquad NVRAM EQ" /></a><a href="https://github.com/TinkeringDao/cronos64"><img src="./assets/pixel/card-cronos64-v2.svg" width="33%" align="top" alt="cronos64: native aarch64 Go runtime and ARMv8 NEON wake-word assembly for unlocked smart displays" /></a><a href="https://github.com/TinkeringDao/actlatch"><img src="./assets/pixel/card-actlatch-v2.svg" width="33%" align="top" alt="actlatch: fail-closed SQLite actuator fault-latch recovery controller for Reachy Mini Wireless" /></a></p>
 
 - <a href="https://github.com/TinkeringDao/CiMind"><img src="./assets/projects/cimind-icon.png" width="18" height="18" align="absmiddle" alt="" />&nbsp;<b>CiMind</b></a>: Zero-cloud dementia &amp; MCI assistive-cognition kernel (`GDS 1–7`), `< 5 ms` camera-free safety reflex reducer, 21-day `Median/MAD` drift sentinel, SHA-256 SQLite audit ledger, and merged [`vectorize-io/hindsight#6887`](https://github.com/vectorize-io/hindsight/pull/6887) ([`DOI: 10.5281/zenodo.24593980`](https://doi.org/10.5281/zenodo.24593980)).
 - <a href="https://github.com/TinkeringDao/satori"><img src="./assets/projects/satori-icon.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<b>satori</b></a>: Offline Android voice recorder, streaming `sherpa-onnx` transcriber, Malayalam-to-English `IndicTrans2` reader, and local `llama.cpp` note synthesizer for standard displays and the Motorola Razr cover screen.
-- <a href="https://github.com/TinkeringDao/Ashareeri"><img src="./assets/projects/ashareeri-icon-v2.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<b>Ashareeri</b></a>: Zero-login, cookie-free civic transparency and live weather/infrastructure radar map for Kerala (`20,999` wards, PWD road warranties, `Rs. 100` ward budget explorer, `Rs. 10` bilingual `ML`/`EN` RTI drafter, `100%` direct-to-charity Narangamittayi; [`DOI: 10.5281/zenodo.24615300`](https://doi.org/10.5281/zenodo.24615300)).
+- <a href="https://github.com/TinkeringDao/Ashareeri"><img src="./assets/projects/ashareeri-icon-v2.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp;<b>Ashareeri</b></a>: Zero-login, cookie-free civic &amp; infrastructure radar atlas for Kerala (`20,999` wards, `22` switchable layers, PWD road warranties, live SLDC/Vidyut PRAVAH power grid, `IST`-scheduled 3D rail, Citizen Finance, `Rs. 10` bilingual `ML`/`EN` RTI drafter, and `100%` direct-to-charity Narangamittayi; [`DOI: 10.5281/zenodo.24615300`](https://doi.org/10.5281/zenodo.24615300)).
 - **[wdsweave](https://github.com/TinkeringDao/wdsweave)**: Clean-room OpenWrt `24.10` hybrid wired/WDS mesh provisioning toolkit, `QCA9563` / `QCA9886` architecture notes, and deterministic UCI generator for TP-Link Deco M4R / P9 nodes.
 - **[firnmesh](https://github.com/TinkeringDao/firnmesh)**: Sub-zero solar Li-Ion MPPT power management, `< 1 uA` `P25Q16H` QSPI deep-sleep gating, `SX1262` front-end calibration, and DFU CLI for Seeed SenseCAP Solar Node P1-Pro (`nRF52840` + `SX1262`).
 - **[auxpane](https://github.com/TinkeringDao/auxpane)**: Native macOS `IODPDevice` DisplayPort AUX (`DPCD 0x4B0..0x4FF`) volatile-SRAM `3840x1080` dual-monitor split controller and bezel-aware window manager for Synaptics `VMM5322` / Lenovo ThinkPad TB3 Dock Gen 2 (`40AN`).
@@ -65,9 +65,9 @@ Click any bench module to jump straight to the repository.
 Somebody left a flight case under the soldering station. It is not locked.
 
 <details>
-<summary><a name="vault"><img src="./assets/pixel/vault-bar.svg" width="1200" height="136" alt="Open the firmware crate: 3 more LoRa and CI repositories" /></a></summary>
+<summary><a name="vault"><img src="./assets/pixel/vault-bar-v2.svg" width="1200" height="136" alt="Open the firmware crate: 3 more LoRa and CI repositories" /></a></summary>
 <br />
-<img src="./assets/pixel/vault-open-hd.svg" width="1200" height="304" alt="Crate opened: wadamesh, meshcomod, and .github" />
+<img src="./assets/pixel/vault-open-v2.svg" width="1200" height="304" alt="Crate opened: wadamesh, meshcomod, and .github" />
 
 - <a href="https://github.com/TinkeringDao/wadamesh"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/wadamesh-badge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/wadamesh-badge-light.svg"><img src="./assets/projects/wadamesh-badge-dark.svg" width="18" height="18" align="absmiddle" alt="" /></picture>&nbsp;<b>wadamesh</b></a>: Touch-UI MeshCore LoRa companion firmware fork (`nRF52840` / `ESP32-S3`, `LR1110` / `SX1262`), including upstream Elecrow ThinkNode M9 contribution [`ALLFATHER-BV/wadamesh#826`](https://github.com/ALLFATHER-BV/wadamesh/pull/826) merged in `beta_103`.
 - **[meshcomod](https://github.com/TinkeringDao/meshcomod)**: MeshCore repeater and companion firmware builds (`ESP32` / `nRF52`).
@@ -79,23 +79,27 @@ Somebody left a flight case under the soldering station. It is not locked.
 Behind the terms-of-service fog, two familiar schemers are stirring a mandatory cloud subscription.
 
 <details>
-<summary><a name="fog"><img src="./assets/pixel/fog-bar.svg" width="1200" height="136" alt="Enter the cloud-lock fog: boss ahead" /></a></summary>
+<summary><a name="fog"><img src="./assets/pixel/fog-bar-v2.svg" width="1200" height="136" alt="Enter the cloud-lock fog: boss ahead" /></a></summary>
 <br />
-<a href="https://github.com/TinkeringDao/TinkeringDao/blob/main/LEGAL.md"><img src="./assets/pixel/boss-v3.svg" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
+<a href="https://github.com/TinkeringDao/TinkeringDao/blob/main/LEGAL.md"><img src="./assets/pixel/boss-v4.svg" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
 
 **Proprietary Cloud Lock-In &amp; Brickware (`HTTP 402`).** Weakness: statutory clean-room interoperability (`EU Dir. 2009/24/EC Art. 6`, `UrhG § 69d / § 69e`) and open-source firmware that runs locally on hardware you already paid for.
 </details>
 
 ## <a name="h-stack"><img src="./assets/pixel/h-stack.svg" width="28" height="28" align="absmiddle" alt="" /></a> Periodic Table of the Bench
 
-<img src="./assets/pixel/stack.svg" width="1200" height="584" alt="Periodic Table of the Bench: 25 local-first languages, on-device AI and DSP engines, silicon MCUs and radios, and mesh infrastructure" />
+<img src="./assets/pixel/stack-v2.svg" width="1200" height="608" alt="Periodic Table of the Bench: 25 local-first languages, on-device AI and DSP engines, silicon MCUs and radios, mesh infrastructure, and public supply-chain security" />
+
+## <a name="h-shield"><img src="./assets/pixel/h-shield.svg" width="28" height="28" align="absmiddle" alt="" /></a> Security by Subtraction
+
+Nothing is unbreakable, so I try to leave very little standing to break. Speech, translation, and care models run offline without user accounts or API keys; civic maps ship as static builds with zero cookies, strict `connect-src 'self'` CSP, and SSRF-locked edge proxies; robotic actuators fail closed; and releases pass through hardware-key commit signing (`Nitrokey 3`) plus SHA-pinned workflows (`zizmor`, `gitleaks`). If you ever spot a flaw, please report it via [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md).
 
 ## <a name="h-faq"><img src="./assets/pixel/h-faq.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Partners &amp; Statutory FAQ
 
 Hardware supporting active bench validation, plus plain-English legal &amp; licensing answers.
 
 <details>
-<summary><a name="faq"><img src="./assets/pixel/faq-bar-hd.svg" width="1200" height="136" alt="Bench partners and statutory FAQ: click to open" /></a></summary>
+<summary><a name="faq"><img src="./assets/pixel/faq-bar-v2.svg" width="1200" height="136" alt="Bench partners and statutory FAQ: click to open" /></a></summary>
 <br />
 
 **Component &amp; Infrastructure Support**
@@ -127,13 +131,13 @@ Strictly on lawfully acquired first-party hardware via black-box protocol observ
 ## <a name="h-connect"><img src="./assets/pixel/h-connect.svg" width="28" height="28" align="absmiddle" alt="" /></a> Connect
 
 <p align="center">
-  <a href="https://tinkeringdao.dev"><img src="./assets/pixel/btn-website.svg" height="44" alt="tinkeringdao.dev" /></a>
-  <a href="https://ashareeri.tinkeringdao.dev"><img src="./assets/pixel/btn-ashareeri.svg" height="44" alt="Ashareeri Live Map" /></a>
-  <a href="https://tinkeringdao.dev/research/cimind/"><img src="./assets/pixel/btn-monograph.svg" height="44" alt="CiMind Monograph" /></a>
-  <a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/btn-journal.svg" height="44" alt="Field Journal" /></a>
-  <a href="mailto:hello@tinkeringdao.dev"><img src="./assets/pixel/btn-email.svg" height="44" alt="hello@tinkeringdao.dev" /></a>
+  <a href="https://tinkeringdao.dev"><img src="./assets/pixel/btn-website-v2.svg" height="44" alt="tinkeringdao.dev" /></a>
+  <a href="https://ashareeri.tinkeringdao.dev"><img src="./assets/pixel/btn-ashareeri-v2.svg" height="44" alt="Ashareeri Map" /></a>
+  <a href="https://tinkeringdao.dev/research/cimind/"><img src="./assets/pixel/btn-monograph-v2.svg" height="44" alt="CiMind Paper" /></a>
+  <a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/btn-journal-v2.svg" height="44" alt="Field Journal" /></a>
+  <a href="mailto:hello@tinkeringdao.dev"><img src="./assets/pixel/btn-email-v2.svg" height="44" alt="hello@tinkeringdao.dev" /></a>
 </p>
 
 All repositories are published gratuitously as non-commercial FOSS (EU CRA `Regulation (EU) 2024/2847` Recitals 15 &amp; 18; no paid consulting, commercial licensing, or paid support services). See [`LEGAL.md`](LEGAL.md) for statutory interoperability, trademark nominative fair use (`§ 23 Abs. 1 Nr. 3 MarkenG`), and German statutory notices.
 
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-hd.svg" width="1200" height="384" alt="Bavarian sunrise: all systems local, TinkeringDao Labs." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v2.svg" width="1200" height="384" alt="Bavarian sunrise: all systems local, TinkeringDao Labs." /></a>
