@@ -88,11 +88,16 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 
 ## <a name="h-stack"><img src="./assets/pixel/h-stack.svg" width="28" height="28" align="absmiddle" alt="" /></a> Periodic Table of the Bench
 
-<img src="./assets/pixel/stack-v2.svg" width="1200" height="608" alt="Periodic Table of the Bench: 25 local-first languages, on-device AI and DSP engines, silicon MCUs and radios, mesh infrastructure, and public supply-chain security" />
+<img src="./assets/pixel/stack-v3.svg" width="1200" height="884" alt="Periodic Table of the Bench: 25 local-first build elements plus 18 f-block reverse-engineering, OSINT, SAST, CTI, and DFIR tools" />
 
-## <a name="h-shield"><img src="./assets/pixel/h-shield.svg" width="28" height="28" align="absmiddle" alt="" /></a> Security by Subtraction
+## <a name="h-shield"><img src="./assets/pixel/h-shield.svg" width="28" height="28" align="absmiddle" alt="" /></a> Security, Reverse-Engineering &amp; DFIR Toolchain
 
-Nothing is unbreakable, so I try to leave very little standing to break. Speech, translation, and care models run offline without user accounts or API keys; civic maps ship as static builds with zero cookies, strict `connect-src 'self'` CSP, and SSRF-locked edge proxies; robotic actuators fail closed; and releases pass through hardware-key commit signing (`Nitrokey 3`) plus SHA-pinned workflows (`zizmor`, `gitleaks`). If you ever spot a flaw, please report it via [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md).
+- **Firmware, Silicon &amp; Binary RE**: `Ghidra`, `Rizin`, `Hopper`, `Binwalk`, `OWASP EMBA`, `OpenOCD` (`SWD` / `JTAG`), and `dtc` (`FDT v17`) for `ELF` / `Mach-O` / `SquashFS` / `FIT` / `uImage` teardown, embedded Linux CVE/SBOM auditing, and clean-room `DisplayPort AUX`, `RFCOMM`, and `802.11` driver engineering (`auxpane`, `biquadctl`, `cronos64`, `wdsweave`).
+- **Mobile &amp; Memory DFIR**: Amnesty `MVT` (`mvt-ios` / `mvt-android` `STIX2` spyware forensics), `MobSF` + `JADX` (`APK` / `IPA` static and dynamic binary auditing), and `Volatility 3` + `YARA` memory forensics and malware IOC triage.
+- **SAST, SCA &amp; Supply-Chain Provenance**: `Semgrep` multi-language AST/taint rules, `Trivy` container CVE / IaC / `CycloneDX` SBOM scanning, `zizmor` workflow static analysis, `SHA-256`-verified `Gitleaks` + `TruffleHog` secret gates, `dependency-review-action`, and CI-enforced `Nitrokey 3` (`OpenPGP` / `FIDO2`) commit signature verification across all `13` repositories ([`TinkeringDao/.github`](https://github.com/TinkeringDao/.github)).
+- **Network, TLS &amp; Packet Forensics**: `Wireshark` / `TShark` offline `.pcapng` telemetry-leak and cleartext DNS/NTP forensics, `Zeek` + `RITA` passive `RTSP` / `MQTT` logging and C2 beacon / DNS-tunneling analysis, `testssl.sh` TLS `1.3` / cipher / PQC grading, and `ProjectDiscovery` (`httpx`, `katana`, `dnsx`, `tlsx`, `asnmap`).
+- **External OSINT &amp; Domain Posture**: `BBOT` recursive CT-log / ASN / DNS attack-surface graphs, `dnstwist` lookalike-domain detection, `checkdmarc` (`SPF` / `DMARC` / `DNSSEC` / `MTA-STS` / `BIMI`) spoofing posture audits, `ExifTool` document metadata inspection, `GAU`, and `Maigret`.
+- **Threat Intelligence &amp; Runtime Hardening**: `ThreatFox`, `CISA KEV`, `AlienVault OTX`, `Ransomware.live`, and `STIX2` IOC correlation; paired with SSRF-allowlisted `Cloudflare Workers` proxies, strict `connect-src 'self'` CSP, automated hijacked-domain and `VITE_*` bundle-secret gates (`@ashareeri/compliance`), `SHA-256` hash-chained SQLite ledgers (`CiMind`, `Ashareeri`), `OpenWrt` `nftables` / `WPA3-SAE` isolation, and coordinated disclosure via [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md).
 
 ## <a name="h-faq"><img src="./assets/pixel/h-faq.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Partners &amp; Statutory FAQ
 
