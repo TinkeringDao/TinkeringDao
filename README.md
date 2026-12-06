@@ -20,18 +20,16 @@
 </details>
 
 <p align="center">
-  <b>Working with the grain of silicon, radio, and quiet attention.</b><br />
-  <b>TinkeringDao Labs</b> builds local-first software, civic systems, firmware, and electronics where intelligence meets physical hardware &mdash; from on-device speech, translation, and episodic memory models, zero-cookie civic radar maps, and sub-zero solar <code>868 MHz</code> LoRa / OpenWrt WDS meshes to fail-closed robotics safety latches and clean-room silicon drivers. Measured on real benches in Bavaria, Germany and published as open source.
+  <b>Embedded Systems, On-Device AI, Civic Infrastructure &amp; Security Engineering &mdash; Bavaria, Germany</b><br />
+  <b>TinkeringDao Labs</b> builds open-source firmware, offline speech and assistive-cognition models, civic GIS platforms, and clean-room hardware drivers across <code>ARMv8</code>, <code>nRF52</code>, <code>QCA</code>, and <code>macOS IOKit</code> &mdash; running locally without cloud accounts, telemetry, or vendor daemons.
 </p>
 
-Clouds go dark. Warranties expire. Vendor apps demand an account to toggle a wire. Silicon still works.
-
 <details>
-<summary><a name="quest"><img src="./assets/pixel/quest-v2.svg" width="1200" height="312" alt="The hardware road: Cloud Paywall, Dead API, Locked DPCD, and -15C Ice. Click to flash clean-room firmware." /></a></summary>
+<summary><a name="quest"><img src="./assets/pixel/quest-v3.svg" width="1200" height="312" alt="Bench constraints: Cloud AI Latency, App-Locked Buses, Winter Solar Drain, and Opaque Binaries. Click to view verified fixes." /></a></summary>
 <br />
-<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-v2.svg" width="1200" height="312" alt="Clean-room firmware flashed: 0 EUR/mo cloud rent, 100% offline, IOKit AUX unlocked, sub-uA solar MPPT." /></a>
+<a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-v3.svg" width="1200" height="312" alt="Resolved on the bench: sub-5ms offline AI, clean-room drivers, sub-uA solar deep sleep, and RE plus hardware-signed CI." /></a>
 
-**Four lock-in traps cleared.** On-device speech and assistive cognition run without API keys (`CiMind`, `satori`), civic ward data loads from static vector layers without cookies (`Ashareeri`), ultrawide split-mode writes straight to volatile `DPCD` SRAM (`auxpane`), and solar `868 MHz` LoRa repeaters sleep below `1 uA` through Alpine winters (`firnmesh`).
+**Verified across active repositories.** Speech, translation, and assistive-cognition kernels execute offline (`CiMind`, `satori`); peripheral and router control talks directly to `IODPDevice DPCD`, Bluetooth `RFCOMM`, and `OpenWrt WDS` without vendor daemons (`auxpane`, `biquadctl`, `wdsweave`); solar `868 MHz` LoRa nodes gate `QSPI` flash below `1 uA` with cold-temperature `MPPT` (`firnmesh`); and firmware teardowns plus `13 / 13` repositories pass `Ghidra` / `Rizin` verification, `zizmor` + `Gitleaks` gates, and `Nitrokey 3` commit signing.
 </details>
 
 ## <a name="h-about"><img src="./assets/pixel/h-about.svg" width="28" height="28" align="absmiddle" alt="" /></a> About Me
