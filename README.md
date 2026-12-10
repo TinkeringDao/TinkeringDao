@@ -1,5 +1,5 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero-v3.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · LLM-First Research Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-v4.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · LLM-First Research Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
 <a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-v2.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
