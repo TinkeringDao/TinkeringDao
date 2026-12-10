@@ -1,5 +1,5 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero-v2.svg" width="1200" height="528" alt="TinkeringDao Bavarian hardware and local-first AI bench. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-v3.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · LLM-First Research Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
 <a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-v2.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
@@ -21,7 +21,7 @@
 </details>
 
 <p align="center">
-  <b>Embedded Systems, On-Device AI, Civic Infrastructure &amp; Security Engineering &mdash; Bavaria, Germany</b><br />
+  <b>Embedded Systems, On-Device AI, Civic Infrastructure &amp; Security Engineering &mdash; Bayern, Germany</b><br />
   <b>TinkeringDao Labs</b> builds open-source firmware, offline speech and assistive-cognition models, civic GIS platforms, and clean-room hardware drivers across <code>ARMv8</code>, <code>nRF52</code>, <code>QCA</code>, and <code>macOS IOKit</code> &mdash; running locally without cloud accounts, telemetry, or vendor daemons.
 </p>
 
@@ -146,4 +146,4 @@ Strictly on lawfully acquired first-party hardware via black-box protocol observ
 
 All repositories are published gratuitously as non-commercial FOSS (EU CRA `Regulation (EU) 2024/2847` Recitals 15 &amp; 18; no paid consulting, commercial licensing, or paid support services). See [`LEGAL.md`](LEGAL.md) for statutory interoperability, trademark nominative fair use (`§ 23 Abs. 1 Nr. 3 MarkenG`), and German statutory notices.
 
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v2.svg" width="1200" height="384" alt="Bavarian sunrise: all systems local, TinkeringDao Labs." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v3.svg" width="1200" height="384" alt="Bayern sunrise: all systems local, TinkeringDao Labs." /></a>
