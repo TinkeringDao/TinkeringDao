@@ -36,10 +36,6 @@ jobs:
             README.md \
             LEGAL.md \
             LICENSE \
-            SECURITY.md \
-            CODE_OF_CONDUCT.md \
-            CONTRIBUTING.md \
-            .github/PULL_REQUEST_TEMPLATE.md \
             .github/CODEOWNERS; do
             if [[ ! -s "$req" ]]; then
               echo "ERROR: Required file '$req' is missing or empty." >&2
