@@ -1,5 +1,5 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero-v4.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · LLM-First Research Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-v5.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · Physical &amp; On-Device AI &amp; Systems Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
 <a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-v2.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
@@ -82,9 +82,9 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 <details>
 <summary><a name="fog"><img src="./assets/pixel/fog-bar-v2.svg" width="1200" height="136" alt="Enter the cloud-lock fog: boss ahead" /></a></summary>
 <br />
-<a href="https://github.com/TinkeringDao/TinkeringDao/blob/main/LEGAL.md"><img src="./assets/pixel/boss-v4.svg" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
+<a href="https://github.com/TinkeringDao/.github/blob/main/LEGAL.md"><img src="./assets/pixel/boss-v4.svg" width="1200" height="448" alt="Boss fight: TinkeringDao uncorks fw.bin to defeat Proprietary Cloud Lock-In and Brickware" /></a>
 
-**Proprietary Cloud Lock-In &amp; Brickware (`HTTP 402`).** Weakness: statutory clean-room interoperability (`EU Dir. 2009/24/EC Art. 6`, `UrhG § 69d / § 69e`) and open-source firmware that runs locally on hardware you already paid for.
+**Proprietary Cloud Lock-In &amp; Brickware (`HTTP 402`).** Weakness: clean-room protocol engineering and open-source firmware that runs locally on hardware you already paid for.
 </details>
 
 ## <a name="h-stack"><img src="./assets/pixel/h-stack.svg" width="28" height="28" align="absmiddle" alt="" /></a> Periodic Table of the Bench
@@ -100,12 +100,12 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 - **External OSINT &amp; Domain Posture**: `BBOT` recursive CT-log / ASN / DNS attack-surface graphs, `dnstwist` lookalike-domain detection, `checkdmarc` (`SPF` / `DMARC` / `DNSSEC` / `MTA-STS` / `BIMI`) spoofing posture audits, `ExifTool` document metadata inspection, `GAU`, and `Maigret`.
 - **Threat Intelligence &amp; Runtime Hardening**: `ThreatFox`, `CISA KEV`, `AlienVault OTX`, `Ransomware.live`, and `STIX2` IOC correlation; paired with SSRF-allowlisted `Cloudflare Workers` proxies, strict `connect-src 'self'` CSP, automated hijacked-domain and `VITE_*` bundle-secret gates (`@ashareeri/compliance`), `SHA-256` hash-chained SQLite ledgers (`CiMind`, `Ashareeri`), `OpenWrt` `nftables` / `WPA3-SAE` isolation, and coordinated disclosure with Day-0 `SHA-3-512` commitments via [`TinkeringDao/security-advisories`](https://github.com/TinkeringDao/security-advisories) and [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md).
 
-## <a name="h-faq"><img src="./assets/pixel/h-faq.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Partners &amp; Statutory FAQ
+## <a name="h-faq"><img src="./assets/pixel/h-faq.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Partners &amp; FAQ
 
-Hardware supporting active bench validation, plus plain-English legal &amp; licensing answers.
+Hardware supporting active bench validation, plus licensing and interoperability answers.
 
 <details>
-<summary><a name="faq"><img src="./assets/pixel/faq-bar-v2.svg" width="1200" height="136" alt="Bench partners and statutory FAQ: click to open" /></a></summary>
+<summary><a name="faq"><img src="./assets/pixel/faq-bar-v3.svg" width="1200" height="136" alt="Bench partners and FAQ: click to open" /></a></summary>
 <br />
 
 **Component &amp; Infrastructure Support**
@@ -117,13 +117,13 @@ Hardware supporting active bench validation, plus plain-English legal &amp; lice
 <details>
 <summary><b>Are TinkeringDao Labs repositories commercial products?</b></summary>
 <br />
-No. All repositories are published gratuitously as non-commercial FOSS within the meaning of the EU Cyber Resilience Act (<code>Regulation (EU) 2024/2847</code>, Recitals 15 &amp; 18), without paid consulting, commercial dual-licensing, or paid support services.
+No. All repositories are published as non-commercial open-source software without paid consulting, commercial dual-licensing, or paid support contracts.
 </details>
 
 <details>
 <summary><b>How are hardware drivers like auxpane, biquadctl, and wdsweave developed?</b></summary>
 <br />
-Strictly on lawfully acquired first-party hardware via black-box protocol observation and clean-room re-implementation for hardware interoperability under <code>EU Directive 2009/24/EC Article 6</code> and German <code>UrhG § 69d / § 69e</code>. Third-party product names are cited solely for compatibility identification under nominative fair use (<code>§ 23 Abs. 1 Nr. 3 MarkenG</code>). See <a href="LEGAL.md"><code>LEGAL.md</code></a>.
+On personally owned hardware via black-box protocol observation and clean-room re-implementation &mdash; zero vendor SDK code or firmware binaries are redistributed. Third-party product names identify compatible hardware only.
 </details>
 
 <details>
@@ -144,6 +144,6 @@ Strictly on lawfully acquired first-party hardware via black-box protocol observ
   <a href="mailto:hello@tinkeringdao.dev"><img src="./assets/pixel/btn-email-v2.svg" height="44" alt="hello@tinkeringdao.dev" /></a>
 </p>
 
-All repositories are published gratuitously as non-commercial FOSS (EU CRA `Regulation (EU) 2024/2847` Recitals 15 &amp; 18; no paid consulting, commercial licensing, or paid support services). See [`LEGAL.md`](LEGAL.md) for statutory interoperability, trademark nominative fair use (`§ 23 Abs. 1 Nr. 3 MarkenG`), and German statutory notices.
+All repositories are published as non-commercial open-source software without paid consulting, commercial licensing, or paid support. See [`LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md) for clean-room interoperability, trademark, and statutory notices.
 
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v3.svg" width="1200" height="384" alt="Bayern sunrise: all systems local, TinkeringDao Labs." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v4.svg" width="1200" height="384" alt="Bayern sunrise: all systems local, TinkeringDao Labs." /></a>
