@@ -1,5 +1,5 @@
 <details>
-<summary><a name="hero"><img src="./assets/pixel/hero-v5.svg" width="1200" height="528" alt="TinkeringDao — Bayern, Germany · Physical &amp; On-Device AI &amp; Systems Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
+<summary><a name="hero"><img src="./assets/pixel/hero-v5.svg" width="1200" height="528" alt="TinkeringDao — Physical &amp; On-Device AI &amp; Systems Lab. Click to uncork fw.bin and power on the bench." /></a></summary>
 <br />
 <a href="https://tinkeringdao.dev"><img src="./assets/pixel/bench-lit-v2.svg" width="1200" height="448" alt="Bench online: fw.bin uncorked, oscilloscope, Satori grille, Ashareeri radar, and solar LoRa repeater active." /></a>
 
@@ -21,7 +21,7 @@
 </details>
 
 <p align="center">
-  <b>Embedded Systems, On-Device AI, Civic Infrastructure &amp; Security Engineering &mdash; Bayern, Germany</b><br />
+  <b>Embedded Systems, On-Device AI, Civic Infrastructure &amp; Security Engineering</b><br />
   <b>TinkeringDao Labs</b> builds open-source firmware, offline speech and assistive-cognition models, civic GIS platforms, and clean-room hardware drivers across <code>ARMv8</code>, <code>nRF52</code>, <code>QCA</code>, and <code>macOS IOKit</code> &mdash; running locally without cloud accounts, telemetry, or vendor daemons.
 </p>
 
@@ -146,4 +146,4 @@ On personally owned hardware via black-box protocol observation and clean-room r
 
 All repositories are published as non-commercial open-source software without paid consulting, commercial licensing, or paid support. See [`LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md) for clean-room interoperability, trademark, and statutory notices.
 
-<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v4.svg" width="1200" height="384" alt="Bayern sunrise: all systems local, TinkeringDao Labs." /></a>
+<a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v4.svg" width="1200" height="384" alt="Sunrise: all systems local, TinkeringDao Labs." /></a>
