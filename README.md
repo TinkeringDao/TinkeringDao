@@ -30,7 +30,7 @@
 <br />
 <a href="https://tinkeringdao.dev/log/"><img src="./assets/pixel/quest-clear-v3.svg" width="1200" height="312" alt="Resolved on the bench: sub-5ms offline AI, clean-room drivers, sub-uA solar deep sleep, and RE plus hardware-signed CI." /></a>
 
-**Verified across active repositories.** Speech, wearable memory, translation, and assistive-cognition kernels execute offline (`CiMind`, `Citta`, `satori`); peripheral and router control talks directly to `IODPDevice DPCD`, Bluetooth `RFCOMM`, and `OpenWrt WDS` without vendor daemons (`auxpane`, `biquadctl`, `wdsweave`); solar `868 MHz` LoRa nodes gate `QSPI` flash below `1 uA` with cold-temperature `MPPT` (`firnmesh`); and firmware teardowns plus `15 / 15` public repositories pass `Ghidra` / `Rizin` verification, `zizmor` + `Gitleaks` gates, and `Nitrokey 3` commit signing.
+**Verified across active repositories.** Speech, wearable memory, translation, and assistive-cognition kernels execute offline (`CiMind`, `Citta`, `satori`); peripheral and router control talks directly to `IODPDevice DPCD`, Bluetooth `RFCOMM`, and `OpenWrt WDS` without vendor daemons (`auxpane`, `biquadctl`, `wdsweave`); solar `868 MHz` LoRa nodes gate `QSPI` flash below `1 uA` with cold-temperature `MPPT` (`firnmesh`); compiled firmware and native binaries are audited with `Ghidra`, `Rizin`, `Binwalk`, and `OpenOCD`; and all `15 / 15` public repositories enforce SHA-pinned `zizmor` + `Gitleaks` gates and `Nitrokey 3` commit signing.
 </details>
 
 ## <a name="h-about"><img src="./assets/pixel/h-about.svg" width="28" height="28" align="absmiddle" alt="" /></a> About Me
@@ -93,11 +93,11 @@ Behind the terms-of-service fog, two familiar schemers are stirring a mandatory 
 
 ## <a name="h-shield"><img src="./assets/pixel/h-shield.svg" width="28" height="28" align="absmiddle" alt="" /></a> Security, Reverse-Engineering &amp; DFIR Toolchain
 
-- **Firmware, Silicon &amp; Binary RE**: `Ghidra`, `Rizin`, `Hopper`, `Binwalk`, `OWASP EMBA`, `OpenOCD` (`SWD` / `JTAG`), and `dtc` (`FDT v17`) for `ELF` / `Mach-O` / `SquashFS` / `FIT` / `uImage` teardown, embedded Linux CVE/SBOM auditing, and clean-room `DisplayPort AUX`, `RFCOMM`, and `802.11` driver engineering (`auxpane`, `biquadctl`, `cronos64`, `wdsweave`).
+- **Firmware, Silicon &amp; Binary Analysis**: `Ghidra`, `Rizin`, `Binwalk`, `OWASP EMBA`, `OpenOCD` (`SWD` / `JTAG`), and `dtc` (`FDT v17`) for own-build `ELF` / `Mach-O` / `SquashFS` / `FIT` / `uImage` binary verification, board bring-up (`firnmesh`, `wadamesh`, `cronos64`), embedded Linux CVE/SBOM auditing, and authorized VDP security research; paired with black-box wire/bus protocol observation for clean-room `DisplayPort AUX`, `RFCOMM`, and `802.11` drivers (`auxpane`, `biquadctl`, `wdsweave`).
 - **Mobile &amp; Memory DFIR**: Amnesty `MVT` (`mvt-ios` / `mvt-android` `STIX2` spyware forensics), `MobSF` + `JADX` (`APK` / `IPA` static and dynamic binary auditing), and `Volatility 3` + `YARA` memory forensics and malware IOC triage.
 - **SAST, SCA &amp; Supply-Chain Provenance**: `Semgrep` multi-language AST/taint rules, `Trivy` container CVE / IaC / `CycloneDX` SBOM scanning, `zizmor` workflow static analysis, `SHA-256`-verified `Gitleaks` + `TruffleHog` secret gates, `dependency-review-action`, and CI-enforced `Nitrokey 3` (`OpenPGP` / `FIDO2`) commit signature verification across all `15` public repositories ([`TinkeringDao/.github`](https://github.com/TinkeringDao/.github)).
 - **Network, TLS &amp; Packet Forensics**: `Wireshark` / `TShark` offline `.pcapng` telemetry-leak and cleartext DNS/NTP forensics, `Zeek` + `RITA` passive `RTSP` / `MQTT` logging and C2 beacon / DNS-tunneling analysis, `testssl.sh` TLS `1.3` / cipher / PQC grading, and `ProjectDiscovery` (`httpx`, `katana`, `dnsx`, `tlsx`, `asnmap`).
-- **External OSINT &amp; Domain Posture**: `BBOT` recursive CT-log / ASN / DNS attack-surface graphs, `dnstwist` lookalike-domain detection, `checkdmarc` (`SPF` / `DMARC` / `DNSSEC` / `MTA-STS` / `BIMI`) spoofing posture audits, `ExifTool` document metadata inspection, `GAU`, and `Maigret`.
+- **Attack-Surface &amp; Domain Posture**: `BBOT` CT-log / ASN / DNS asset-exposure mapping, `dnstwist` lookalike-domain detection, `checkdmarc` (`SPF` / `DMARC` / `DNSSEC` / `MTA-STS` / `BIMI`) mail-spoofing posture audits, and `ExifTool` release-artifact metadata inspection.
 - **Threat Intelligence &amp; Runtime Hardening**: `ThreatFox`, `CISA KEV`, `AlienVault OTX`, `Ransomware.live`, and `STIX2` IOC correlation; paired with SSRF-allowlisted `Cloudflare Workers` proxies, strict `connect-src 'self'` CSP, automated hijacked-domain and `VITE_*` bundle-secret gates (`@ashareeri/compliance`), `SHA-256` hash-chained SQLite ledgers (`CiMind`, `Ashareeri`), `OpenWrt` `nftables` / `WPA3-SAE` isolation, and coordinated disclosure with Day-0 `SHA-3-512` commitments via [`TinkeringDao/security-advisories`](https://github.com/TinkeringDao/security-advisories) and [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md).
 
 ## <a name="h-faq"><img src="./assets/pixel/h-faq.svg" width="28" height="28" align="absmiddle" alt="" /></a> Bench Partners &amp; FAQ
@@ -115,9 +115,9 @@ Hardware supporting active bench validation, plus licensing and interoperability
 - [LiveKit](https://livekit.io) (realtime WebRTC/SIP voice infrastructure), [Deepgram](https://deepgram.com) (`Nova-3` STT and `Aura-2` TTS), and [Composio](https://composio.dev) (structured MCP tool integrations).
 
 <details>
-<summary><b>Are TinkeringDao Labs repositories commercial products?</b></summary>
+<summary><b>Are these public GitHub repositories commercial products?</b></summary>
 <br />
-No. All repositories are published as non-commercial open-source software without paid consulting, commercial dual-licensing, or paid support contracts.
+No. Public upstream repositories under <code>@TinkeringDao</code> are provided gratuitously as open-source software outside commercial distribution unless governed by a separate written agreement.
 </details>
 
 <details>
@@ -144,6 +144,6 @@ On personally owned hardware via black-box protocol observation and clean-room r
   <a href="mailto:hello@tinkeringdao.dev"><img src="./assets/pixel/btn-email-v2.svg" height="44" alt="hello@tinkeringdao.dev" /></a>
 </p>
 
-All repositories are published as non-commercial open-source software without paid consulting, commercial licensing, or paid support. See [`LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md) for clean-room interoperability, trademark, and statutory notices.
+Public upstream repositories are provided gratuitously as open-source software under their respective SPDX licenses unless governed by a separate written agreement. See [`LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md) for clean-room interoperability, trademark, and statutory notices.
 
 <a href="https://tinkeringdao.dev"><img src="./assets/pixel/credits-v4.svg" width="1200" height="384" alt="Sunrise: all systems local, TinkeringDao Labs." /></a>

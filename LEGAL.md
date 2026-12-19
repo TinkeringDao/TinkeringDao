@@ -1,6 +1,6 @@
 # Legal Notices & Statutory Terms
 
-This repository is published by **TinkeringDao Labs** as non-commercial open-source software under [`LICENSE`](LICENSE) and incorporates the organization-wide statutory terms in **[`TinkeringDao/.github/LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md)** by reference, including clean-room hardware interoperability (`EU Dir. 2009/24/EC Art. 6`), nominative trademark compatibility references, RF/electrical operator responsibility, and `AS IS` warranty and liability disclaimers.
+This repository is provided gratuitously by **TinkeringDao Labs** as open-source software under [`LICENSE`](LICENSE) (unless governed by a separate written agreement) and incorporates the organization-wide statutory terms in **[`TinkeringDao/.github/LEGAL.md`](https://github.com/TinkeringDao/.github/blob/main/LEGAL.md)** by reference, including clean-room hardware interoperability (`EU Dir. 2009/24/EC Art. 6`), nominative trademark compatibility references, RF/electrical operator responsibility, and `AS IS` warranty and liability disclaimers.
 
 Third-party product and silicon identifiers belong to their respective owners and denote hardware compatibility only; no affiliation or endorsement is implied.
 
