@@ -108,11 +108,28 @@ Hardware supporting active bench validation, plus licensing and interoperability
 <summary><a name="faq"><img src="./assets/pixel/faq-bar-v3.svg" width="1200" height="136" alt="Bench partners and FAQ: click to open" /></a></summary>
 <br />
 
-**Component &amp; Infrastructure Support**
+**Component, Silicon &amp; Infrastructure Support**
 
-- [Zyxel Networks](https://www.zyxel.com) (`WBE660S` and `NWA130BE` Wi-Fi 7 access points), [ClockworkPi](https://www.clockworkpi.com) (`PicoCalc` handheld terminal), and [Nitrokey](https://www.nitrokey.com) (`Nitrokey 3A/3C NFC` open-source hardware security keys).
-- [ThirdReality](https://www.3reality.com) (Zigbee/Matter `3RVS01031Z` vibration and night-pathway sensors), [Athom](https://www.athom.tech) (`ESPHome` 24 GHz mmWave and PIR/Lux room sensors), [WAGO](https://www.wago.com) (`2060` SMD and `734` PCB terminal blocks), and [Coilcraft](https://www.coilcraft.com) (`XAL4020-222MEC` shielded power inductors).
-- [LiveKit](https://livekit.io) (realtime WebRTC/SIP voice infrastructure), [Deepgram](https://deepgram.com) (`Nova-3` STT and `Aura-2` TTS), and [Composio](https://composio.dev) (structured MCP tool integrations).
+*Silicon, RF &amp; Board Fabrication*
+- <a href="https://www.microchip.com"><img src="./assets/partners/microchip.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Microchip Technology</b></a> &mdash; `WLR089U0-I/RM` Sub-GHz LoRaWAN modules (`SAM R34` + `SX1276`) and `ATECC608B` hardware secure elements.
+- <a href="https://www.st.com"><img src="./assets/partners/stmicroelectronics.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>STMicroelectronics</b></a> &mdash; `STM32WL55CCU6` dual-core Sub-GHz LoRa wireless SoCs and `LSM6DSV16XTR` 6-axis MLC inertial sensors.
+- <a href="https://www.hoperf.com"><img src="./assets/partners/hoperf.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>HopeRF</b></a> *(via [Ineltek GmbH](https://www.ineltek.com))* &mdash; `RFM95W-868S2` `868 MHz` LoRa transceivers and carrier development boards.
+- <a href="https://www.coilcraft.com"><img src="./assets/partners/coilcraft.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Coilcraft</b></a> &mdash; `XAL4020-222MEC` shielded high-current composite power inductors for low-EMI switching rails.
+- <a href="https://www.wago.com"><img src="./assets/partners/wago.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>WAGO</b></a> &mdash; `2060` low-profile SMD board-to-wire terminal blocks and `734` PCB connectors.
+- <a href="https://www.pcbway.com"><img src="./assets/partners/pcbway.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>PCBWay</b></a> &mdash; Open-source engineering PCB, PCBA, and CNC enclosure fabrication support.
+
+*Networking, Security &amp; Edge Hardware*
+- <a href="https://www.zyxel.com"><img src="./assets/partners/zyxel.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Zyxel Networks</b></a> &mdash; `WBE660S` and `NWA130BE` tri-band Wi-Fi 7 enterprise PoE access points.
+- <a href="https://www.nitrokey.com"><img src="./assets/partners/nitrokey.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Nitrokey</b></a> &mdash; `Nitrokey 3A NFC` and `3C NFC` open-source hardware security keys (`OpenPGP` / `FIDO2`).
+- <a href="https://www.clockworkpi.com"><img src="./assets/partners/clockworkpi.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>ClockworkPi</b></a> &mdash; `PicoCalc` (`RP2040` / `RP2350`) handheld terminal with `GPIO` / `SPI` / `UART` / `I2C` expansion.
+- <a href="https://www.3reality.com"><img src="./assets/partners/thirdreality.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>ThirdReality</b></a> &mdash; Zigbee/Matter `3RVS01031Z` vibration and ambient night-pathway sensors.
+- <a href="https://www.athom.tech"><img src="./assets/partners/athom.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Athom</b></a> &mdash; `ESPHome` 24 GHz mmWave + `PIR` / `BH1750` lux presence and IR room controllers.
+
+*Voice, Data &amp; Agent Infrastructure*
+- <a href="https://livekit.io"><img src="./assets/partners/livekit.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>LiveKit</b></a> &mdash; Low-latency EU WebRTC and SIP voice transport infrastructure.
+- <a href="https://neon.com"><img src="./assets/partners/neon.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Neon</b></a> &mdash; Serverless Postgres and Open-Source Partner database infrastructure.
+- <a href="https://deepgram.com"><img src="./assets/partners/deepgram.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Deepgram</b></a> &mdash; `Nova-3` streaming STT and `Aura-2` TTS voice evaluation credits.
+- <a href="https://composio.dev"><img src="./assets/partners/composio.png" width="20" height="20" align="absmiddle" alt="" />&nbsp;<b>Composio</b></a> &mdash; Sandboxed Model Context Protocol (`MCP`) tool integrations.
 
 <details>
 <summary><b>Are these public GitHub repositories commercial products?</b></summary>
